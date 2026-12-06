@@ -3,7 +3,7 @@
 <p align="center">
   Full Stack Engineer &nbsp;|&nbsp; AI Agentic Developer
   <br />
-  <a href="https://gjyanndev.vercel.app">Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://gjyann.vercel.app/">Portfolio</a> &nbsp;·&nbsp;
   <a href="https://linkedin.com/in/gjyanndev">LinkedIn</a> &nbsp;·&nbsp;
   <a href="mailto:m.ghianf@gmail.com">Email</a>
 </p>
