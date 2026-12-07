@@ -25,4 +25,4 @@
 | **AI & LLM** | LLM Integration, RAG, AI Agents, MCP, Langfuse, Deepgram, Claude Code, Codex, Google AI Studio |
 | **Databases** | PostgreSQL, MySQL, MongoDB, Supabase |
 | **Cloud & DevOps** | Docker, GitHub Actions, CI/CD, Vercel, Cloudflare, VPS |
-| **Tools** | WordPress, Payload CMS, Figma, Postman, Swagger, k6, Zeplin |
+| **Tools** | WordPress, Payload CMS, Figma, Postman, Swagger, k6, Zeplin, Livekit |
